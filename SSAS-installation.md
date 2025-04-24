@@ -1,6 +1,6 @@
-[download SQL Server for Developer](https://www.microsoft.com/en-us/sql-server/sql-server-downloads).
+[# download SQL Server for Developer](https://www.microsoft.com/en-us/sql-server/sql-server-downloads).
 
-[Install SQL Server Analysis Services](https://learn.microsoft.com/en-us/analysis-services/instances/install-windows/install-analysis-services?view=asallproducts-allversions)
+[# Install SQL Server Analysis Services](https://learn.microsoft.com/en-us/analysis-services/instances/install-windows/install-analysis-services?view=asallproducts-allversions)
 
 Select the following features during the installation:
 
@@ -22,7 +22,7 @@ Select the following features during the installation:
 ![image](https://github.com/user-attachments/assets/f863d125-beba-4cef-b3c4-4d5139777712)
 
 
-[Post-install Configuration (Analysis Services)](https://learn.microsoft.com/en-us/analysis-services/instances/post-install-configuration-analysis-services?view=asallproducts-allversions)
+[# Post-install Configuration (Analysis Services)](https://learn.microsoft.com/en-us/analysis-services/instances/post-install-configuration-analysis-services?view=asallproducts-allversions)
 
 **How to check for a installed SSAS is default or named instance?**
 
