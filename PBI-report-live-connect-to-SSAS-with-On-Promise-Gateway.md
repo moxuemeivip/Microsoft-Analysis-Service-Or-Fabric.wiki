@@ -8,6 +8,10 @@ SSAS named instance: AS\LULUSSAS, Database name:Adventure Works Internet Sales
 SSAS admin user account:XUEMEIMO1\SSASAdmin, and effectiveusername=admin@xuemeimo1.lab
 
 
+Firewall rule to allow inbound request for SSAS machine:
+![image](https://github.com/user-attachments/assets/4b98ff6c-a887-4ede-8810-f0e53077d10d)
+
+
 PBI Desktop run As XUEMEIMO1\SSASAdmin, and sign in with windows authentication type to SSAS:
 ![image](https://github.com/user-attachments/assets/3bd1bbc3-5586-489e-8330-7f2c243d86e6)
 
