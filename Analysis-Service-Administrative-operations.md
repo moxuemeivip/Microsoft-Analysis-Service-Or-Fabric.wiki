@@ -2,6 +2,8 @@ SSAS administrative operations: backup/restore, synchronize, attach/detach, swit
 
 # backup/restore
 
+[Backup and Restore of Analysis Services Databases](https://learn.microsoft.com/en-us/analysis-services/multidimensional-models/backup-and-restore-of-analysis-services-databases?view=asallproducts-allversions)
+
 ## --Scenarios
 
 you can **recover **a database and its objects **from a particular point in time**. Backup and restore is also a valid technique for **migrating databases to upgraded servers**, **moving databases between servers**, or **deploying a database to a production server**. For the purposes of data recovery, if you do not already have a backup plan and your **data is valuable**, you should design and implement a plan as soon as possible.
