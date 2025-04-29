@@ -35,5 +35,39 @@ Restore location must be the **same server type**. Tabular databases can only be
 ![image](https://github.com/user-attachments/assets/3a2c34b0-b3eb-4259-8170-b7beec1b2523)
 
 
+# Synchronize 
+
+[Synchronize Analysis Services Databases](https://learn.microsoft.com/en-us/analysis-services/multidimensional-models/synchronize-analysis-services-databases?view=asallproducts-allversions)
+
+## --Scenarios
+
+Deploy a database **from a staging server onto a production** server.
+
+Update a database on a production server with the changes made to the data and metadata in a database on a staging server.
+
+**Generate XMLA script **that can be run in the future to synchronize the databases.
+
+In distributed workloads where cubes and dimensions are processed on multiple servers, use database synchronization to **merge the changes into a single database**.
+
+## --Involved resources
+
+Synchronization feature can make two SQL Server Analysis Services databases equivalent by **copying the data and metadata** a database on a source server to a database on a destination server. 
+
+## --Prerequisites
+
+On the **destination **(or target) server from which you initiate database synchronization, you **must be a member** of the Analysis Services server administrator role. On the **source server**, your Windows user account **must have Full Control permissions on the source database.**
+
+**TCP port 2383 must be open **on both servers to allow remote connections between default instances. 
+
+Both the source and destination servers must be the **same version and service pack**.The edition of each installation must support database synchronization. 
+
+## --Steps
+
+[Synchronize Database Wizard](https://learn.microsoft.com/en-us/analysis-services/multidimensional-models/synchronize-analysis-services-databases?view=asallproducts-allversions#synchronize-database-wizard)
+
+
+
+
+
 
 
