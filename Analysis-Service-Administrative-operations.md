@@ -66,16 +66,32 @@ Both the source and destination servers must be the **same version and service p
 [Synchronize Database Wizard](https://learn.microsoft.com/en-us/analysis-services/multidimensional-models/synchronize-analysis-services-databases?view=asallproducts-allversions#synchronize-database-wizard)
 
 
-attach/detach
+# attach/detach
 
+[Attach and Detach Analysis Services Databases](https://learn.microsoft.com/en-us/analysis-services/multidimensional-models/attach-and-detach-analysis-services-databases?view=asallproducts-allversions)
 
---Scenarios
+## --Scenarios
 
 There are often situations when an SQL Server Analysis Services database administrator (dba) wants **to take a database offline for a period, and then bring that database back online on the same server instance, or on a different one.** These situations are often driven by business needs, such as **moving the database to a different disk for better performance, gaining room for database growth, or to upgrade a product**. For all those cases and more, the Attach and Detach commands enable the SQL Server Analysis Services dba to take the database offline and bring it back online with little effort.
 
---Involved resources
---Prerequisites
---Steps
+Attach and Detach commands
+The **Attach command** enables you to **bring online** a database that was taken offline. You can attach the database **to the original server instance, or to another instance.** When you attach a database the user can specify the ReadWriteMode setting for the database. The **Detach **command enables you to **take offline** a database from the server.
+
+The Attach command is used to **bring online an existing database structure**. If the database is attached in **ReadWrite **mode, it **can be attached only one time** to a server instance. However, if the database is attached in **ReadOnly **mode, it **can be attached multiple times to different server instances**. However, the same database cannot be attached more than one time to the same server instance. 
+
+
+## --Involved resources
+
+The database to SSAS instance
+
+## --Prerequisites
+Server or database administrator privileges are required to execute the Detach command.
+
+Server administrator privileges are required to execute the Attach command.
+
+## --Server side Steps for detach
+
+![image](https://github.com/user-attachments/assets/65ab6fb1-9757-470d-bb19-6ef8403bd7f9)
 
 
 
